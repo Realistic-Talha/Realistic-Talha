@@ -1,196 +1,37 @@
-<div align="center">
+<a href="https://www.realistictalha.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="art/hello-dark.svg"><img src="art/hello-light.svg" width="100%" alt="Hey, I’m Talha. A cartoon portrait of me blinks and smiles behind two strips of yellow tape."></picture></a>
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:24283B,100:8A63D2&height=220&section=header&text=Muhammad%20Talha%20Rana&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%E2%80%A2%20Full-Stack%20Web%20%E2%80%A2%20AI%20Enthusiast&descAlignY=55&descSize=16" width="100%"/>
+## I build websites, apps and AI tools
 
-<br/>
+I’m a freelance developer in Islamabad, Pakistan, and I study computer science at Air University. Clients talk to the person who writes the code.
 
-<!-- Social & Portfolio Badges -->
-<a href="https://www.realistictalha.tech/">
-  <img src="https://img.shields.io/badge/Portfolio-realistictalha.tech-8A63D2?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1A1B27" alt="Portfolio"/>
-</a>
-<a href="https://github.com/Realistic-Talha">
-  <img src="https://img.shields.io/badge/GitHub-Realistic--Talha-8A63D2?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1B27" alt="GitHub"/>
-</a>
-<a href="https://twitter.com/realistictalha">
-  <img src="https://img.shields.io/badge/Twitter-@realistictalha-8A63D2?style=for-the-badge&logo=x&logoColor=white&labelColor=1A1B27" alt="Twitter"/>
-</a>
-<a href="mailto:contact@realistictalha.tech">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-8A63D2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A1B27" alt="Email"/>
-</a>
+<a href="https://www.realistictalha.tech"><img src="art/see-portfolio.svg" height="44" alt="See my portfolio"></a>&nbsp;&nbsp;<a href="mailto:talhayameen98@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="art/email-me-dark.svg"><img src="art/email-me-light.svg" height="44" alt="Email me"></picture></a>
 
-<br/><br/>
+## Work you can open
 
-<!-- Animated Typing Text -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8A63D2&center=true&vCenter=true&width=650&lines=Building+cross-platform+apps+with+Flutter;Crafting+modern+web+experiences+with+Next.js;Designing+client-ready+application+architectures;Exploring+AI%2FML+integration+in+production" alt="Typing SVG"/>
+<a href="https://showroom-web-dun.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/8ba-dark.svg"><img src="art/8ba-light.svg" width="100%" alt="A strip of tape sweeps across a laptop and turns a line drawing into the finished 8BA Motors website."></picture></a>
 
-<!-- Profile Views Badge -->
-<br/>
-<img src="https://komarev.com/ghpvc/?username=Realistic-Talha&label=Profile%20Views&color=8A63D2&style=flat-square" alt="Profile Views"/>
+**[8BA Motors](https://showroom-web-dun.vercel.app/)** is a website for a private showroom of rare cars in Dubai. Built with Next.js.
 
-</div>
+<p><a href="https://governex.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/governex-dark.svg"><img src="art/governex-light.svg" width="50%" alt="Governex on a monitor"></picture></a><a href="https://sentriq-os.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/sentriq-dark.svg"><img src="art/sentriq-light.svg" width="50%" alt="Sentriq on a tablet"></picture></a><a href="https://www.albayanai.com/?product=hotels"><picture><source media="(prefers-color-scheme: dark)" srcset="art/al-bayan-dark.svg"><img src="art/al-bayan-light.svg" width="50%" alt="Al-Bayan AI on a laptop"></picture></a><a href="https://github.com/Realistic-Talha/unibuzz_community"><picture><source media="(prefers-color-scheme: dark)" srcset="art/unibuzz-dark.svg"><img src="art/unibuzz-light.svg" width="50%" alt="UniBuzz on two phones"></picture></a></p>
 
-<br/>
+- **[Governex](https://governex.vercel.app/)** keeps a company’s security rules, proof and risks in one place for the auditor.
+- **[Sentriq](https://sentriq-os.vercel.app/)** notices when company files are at risk and explains it in plain words.
+- **[Al-Bayan AI](https://www.albayanai.com/?product=hotels)** is an AI concierge that answers hotel guests in their own language. I built the website.
+- **[UniBuzz](https://github.com/Realistic-Talha/unibuzz_community)** is a Flutter app for classes, attendance and campus news. The screens show my new design with sample data.
 
-## 🧭 About Me
+## Code you can read
 
-<table>
-<tr>
-<td width="60%" valign="top">
+- **[Robust HVI-CIDNet](https://github.com/Realistic-Talha/robust-hvi-cidnet)**: code, results and trained weights for our paper on brightening dark, noisy photos. Python.
+- **[StrataRaft](https://github.com/Realistic-Talha/StrataRaft)**: seven ways for servers in different cities to agree, running side by side, including our own LeaseRaft. Go.
+- **[BookNest](https://github.com/Realistic-Talha/BookNest)**: a library app with reservations and borrowing. React and NestJS. [Try it](https://realistic-talha.github.io/BookNest/).
+- **[AI Story Weaver](https://github.com/Realistic-Talha/ai-story-weaver)**: turns a written story into a narrated video. TypeScript.
 
-I'm a Computer Science student at **Air University, Islamabad** 🇵🇰, specializing in building polished, production-ready applications across mobile and web platforms. With a strong focus on clean architecture, technical project planning, and thoughtful UI/UX, I bridge the gap between design and robust engineering.
+## What’s on my desk
 
-- 🎓 **Education**: BS Computer Science @ Air University
-- 🔭 **Currently Building**: Full-stack web platforms and client-ready mobile products
-- 🌱 **Deepening Skills**: AI/ML integration and advanced software architectures
-- 💬 **Ask me about**: Flutter, Next.js, React, and seamless UI design
-- ⚡ **Fun Fact**: I'd rather refactor legacy code than sleep
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/tools-dark.svg"><img src="art/tools-light.svg" width="100%" alt="Tools I use, written on strips of tape: Next.js, React, TypeScript, Node.js, Flutter, Python, C++, Go, LangChain, OpenAI, Firebase and MongoDB."></picture>
 
-</td>
-<td width="40%" valign="top">
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="100%" alt="Coding Animation"/>
-</td>
-</tr>
-</table>
+## Got something to build?
 
-<br/>
+<a href="https://www.realistictalha.tech/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="art/box-dark.svg"><img src="art/box-light.svg" width="100%" alt="Tell me what you need. An open box addressed to Talha Rana."></picture></a>
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Mobile & Programming Languages**<br/>
-<img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,typescript,javascript,python&theme=dark" alt="Mobile and Languages"/><br/><br/>
-
-**Web & Styling**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,nodejs&theme=dark" alt="Web and Styling"/><br/><br/>
-
-**Tools, Databases & Platforms**<br/>
-<img src="https://skillicons.dev/icons?i=firebase,mongodb,git,github,vscode,figma,postman&theme=dark" alt="Tools and DBs"/>
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>📚 BookNest</h3>
-<p><b>Premium Library Management App</b></p>
-<p>A modern library web app featuring a sophisticated Gold & Obsidian theme, complete with book reservations, a robust cart system, and responsive layout.</p>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-<br/><br/>
-<a href="https://github.com/Realistic-Talha/BookNest"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://realistic-talha.github.io/BookNest/"><img src="https://img.shields.io/badge/Live_Demo-8A63D2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-</td>
-<td width="50%" valign="top">
-<h3>🌐 Al-Bayan AI</h3>
-<p><b>Business AI & Web Platform</b></p>
-<p>A professional business website tailored for showcasing AI solutions, built with modern web standards and integrated with customized digital assets.</p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web_Design-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-<br/><br/>
-<a href="https://www.albayanai.com/"><img src="https://img.shields.io/badge/Live_Site-8A63D2?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🎬 AI Story Weaver</h3>
-<p><b>AI-Powered Video Generator</b></p>
-<p>An intelligent platform that generates dynamic video stories with AI voice cloning, professional export capabilities, and multi-service fallbacks.</p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-<br/><br/>
-<a href="https://github.com/Realistic-Talha/ai-story-weaver"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/></a>
-</td>
-<td width="50%" valign="top">
-<h3>🎓 UniBuzz Community</h3>
-<p><b>University Social Platform</b></p>
-<p>A highly interactive Flutter application designed to connect university students, facilitating resource sharing and campus engagement.</p>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-<br/><br/>
-<a href="https://github.com/Realistic-Talha/unibuzz_community"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>💼 Terminal Portfolio</h3>
-<p><b>Interactive CLI Website</b></p>
-<p>A sleek, command-line interface styled portfolio featuring responsive design, custom terminal animations, and modern React architecture.</p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<br/><br/>
-<a href="https://github.com/Realistic-Talha/portfolio-talha"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://www.realistictalha.tech/"><img src="https://img.shields.io/badge/Live_Demo-8A63D2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-</td>
-<td width="50%" valign="top">
-<h3>🔐 CyberKit Pro</h3>
-<p><b>Security Tools Suite</b></p>
-<p>A comprehensive, JavaScript-powered cybersecurity toolkit packed with specialized utilities for penetration testing and system analysis.</p>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Security-E34F26?style=flat-square&logo=hackaday&logoColor=white"/>
-<br/><br/>
-<a href="https://github.com/Realistic-Talha/cyberkit-pro"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/></a>
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Realistic-Talha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=8A63D2&icon_color=8A63D2&text_color=c9d1d9" alt="GitHub Stats"/>
-  <img width="49%" src="https://streak-stats.demolab.com/?user=Realistic-Talha&theme=tokyonight&hide_border=true&background=1A1B27&stroke=8A63D2&ring=8A63D2&fire=ff6b6b&currStreakLabel=8A63D2" alt="GitHub Streak"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="45%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Realistic-Talha&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=8A63D2&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Realistic-Talha&bg_color=1A1B27&color=8A63D2&line=8A63D2&point=ffffff&area=true&hide_border=true" width="97%" alt="Activity Graph"/>
-</div>
-
-<br/>
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Realistic-Talha&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies"/>
-</div>
-
-<br/>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://twitter.com/realistictalha">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="https://github.com/Realistic-Talha">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**💡 Open to collaborations and exciting opportunities!**
-<br/>
-<i>Let's build something amazing together 🚀</i>
-
-</div>
-
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:24283B,100:8A63D2&height=120&section=footer" width="100%"/>
+Put it in the box on [my contact page](https://www.realistictalha.tech/contact), or write to [talhayameen98@gmail.com](mailto:talhayameen98@gmail.com). I’m also on [LinkedIn](https://linkedin.com/in/realistictalha) and [X](https://twitter.com/realistictalha).
