@@ -4,7 +4,7 @@
 
 I’m a freelance developer in Islamabad, Pakistan, and I study computer science at Air University. Clients talk to the person who writes the code.
 
-<a href="https://www.realistictalha.tech"><img src="art/see-portfolio.svg" height="44" alt="See my portfolio"></a>&nbsp;&nbsp;<a href="mailto:talhayameen98@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="art/email-me-dark.svg"><img src="art/email-me-light.svg" height="44" alt="Email me"></picture></a>
+<a href="https://www.realistictalha.tech"><img src="art/see-portfolio.svg" height="44" alt="See my portfolio"></a>&nbsp;&nbsp;<a href="mailto:connect.talharana@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="art/email-me-dark.svg"><img src="art/email-me-light.svg" height="44" alt="Email me"></picture></a>
 
 ## Work you can open
 
@@ -34,4 +34,4 @@ I’m a freelance developer in Islamabad, Pakistan, and I study computer science
 
 <a href="https://www.realistictalha.tech/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="art/box-dark.svg"><img src="art/box-light.svg" width="100%" alt="Tell me what you need. An open box addressed to Talha Rana."></picture></a>
 
-Put it in the box on [my contact page](https://www.realistictalha.tech/contact), or write to [talhayameen98@gmail.com](mailto:talhayameen98@gmail.com). I’m also on [LinkedIn](https://linkedin.com/in/realistictalha) and [X](https://twitter.com/realistictalha).
+Put it in the box on [my contact page](https://www.realistictalha.tech/contact), or write to [connect.talharana@gmail.com](mailto:connect.talharana@gmail.com). I’m also on [LinkedIn](https://linkedin.com/in/realistictalha) and [X](https://twitter.com/realistictalha).
